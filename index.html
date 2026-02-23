@@ -62,64 +62,69 @@
         <!-- Background Image with Overlay -->
         <div class="absolute inset-0 z-0">
             <img 
-                src="https://placehold.co/1920x1080/0f172a/ffffff?text=Harvest+Specialty+Coffee" 
-                alt="Harvest Specialty Coffee in Qatar" 
+                src="https://imolwncbqxugevwmleed.supabase.co/storage/v1/object/public/public-assets/hero-images/ab648cca-3330-4dd7-a877-9adfe1dfe31e/hero-3-img-0-1771891113630.png" 
+                alt="Harvest Specialty Coffee Roastery" 
                 class="w-full h-full object-cover animate-scale-in delay-0"
             />
-            <!-- Gradient overlay to ensure text readability while keeping the image visible -->
-            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/50 animate-fade-in delay-100"></div>
+            <!-- Gradient overlay for depth and readability -->
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/20 to-black/70 animate-fade-in delay-100"></div>
         </div>
 
         <!-- Header / Navigation -->
-        <header class="relative z-10 w-full px-6 md:px-12 pt-8 flex items-center justify-between animate-fade-in delay-100">
-            <!-- Left: Hamburger Menu -->
-            <button class="p-2 -ml-2 hover:opacity-70 transition-opacity duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded relative z-20" aria-label="Menu">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <header class="relative z-10 w-full px-6 md:px-12 pt-10 flex items-center justify-between animate-fade-in delay-100">
+            <!-- Left: Links (Desktop) -->
+            <nav class="hidden md:flex items-center space-x-10 text-[11px] font-bold tracking-[0.25em] uppercase">
+                <a href="#" class="hover:opacity-50 transition-opacity">Locations</a>
+                <a href="#" class="hover:opacity-50 transition-opacity">Shop</a>
+                <a href="#" class="hover:opacity-50 transition-opacity">Wholesale</a>
+            </nav>
+            
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2 -ml-2 hover:opacity-70 transition-opacity duration-200" aria-label="Menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                     <path d="M3 12H21M3 6H21M3 18H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
                 </svg>
             </button>
+            
+            <!-- Center: Logo -->
+            <div class="absolute left-1/2 -translate-x-1/2">
+                <span class="text-2xl font-black tracking-logo lowercase select-none">harvest</span>
+            </div>
 
-            <!-- Center: Navigation Links (Absolutely centered for perfect alignment) -->
-            <nav class="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center space-x-8 lg:space-x-10 text-[15px] tracking-wide">
-                <a href="#" class="text-white/50 hover:text-white transition-colors duration-200">Home</a>
-                <a href="#" class="text-white hover:text-white/70 transition-colors duration-200">Locations</a>
-                <a href="#" class="text-white hover:text-white/70 transition-colors duration-200">Our Story</a>
-                <a href="#" class="text-white hover:text-white/70 transition-colors duration-200">Sourcing</a>
-                <a href="#" class="text-white hover:text-white/70 transition-colors duration-200">Community</a>
-                <a href="#" class="text-white hover:text-white/70 transition-colors duration-200">Ethos</a>
+            <!-- Right: Links (Desktop) -->
+            <nav class="hidden md:flex items-center space-x-10 text-[11px] font-bold tracking-[0.25em] uppercase text-right">
+                <a href="#" class="hover:opacity-50 transition-opacity">Our Story</a>
+                <a href="#" class="hover:opacity-50 transition-opacity">Ethos</a>
+                <a href="#" class="hover:opacity-50 transition-opacity">Contact</a>
             </nav>
-
-            <!-- Right: Contact -->
-            <a href="#" class="text-[15px] tracking-wide hover:opacity-70 transition-opacity duration-200 relative z-20">Contact</a>
+            
+            <!-- Mobile Contact -->
+            <a href="#" class="md:hidden text-[11px] font-bold tracking-[0.25em] uppercase">Contact</a>
         </header>
 
-        <!-- Middle Content: Slider Info & Line -->
-        <div class="relative z-10 w-full px-6 md:px-12 flex items-center animate-fade-in-up delay-200">
-            <div class="flex items-center space-x-8 whitespace-nowrap">
-                <span class="text-base md:text-lg font-medium tracking-widest">01 / 04</span>
-                <span class="text-base md:text-lg font-medium tracking-widest">HARVEST هارفست</span>
-            </div>
-            
-            <!-- Connecting Line -->
-            <div class="h-[1px] bg-white/40 flex-grow mx-6 md:mx-10"></div>
-            
-            <a href="#" class="text-base md:text-lg font-medium tracking-widest whitespace-nowrap hover:opacity-70 transition-opacity duration-200 group flex items-center">
-                Explore Our Menu
-            </a>
-        </div>
-
-        <!-- Bottom Content: Logo & Scroll Arrow -->
-        <div class="relative z-10 w-full px-6 md:px-12 pb-6 md:pb-10 flex items-end justify-between animate-fade-in-up delay-300">
-            <!-- Massive Logo -->
-            <h1 class="text-[5rem] sm:text-[8rem] md:text-[11rem] lg:text-[14rem] leading-[0.75] font-black tracking-logo lowercase select-none -ml-1 md:-ml-2">
+        <!-- Hero Content -->
+        <div class="relative z-10 flex-grow flex flex-col items-center justify-center text-center px-6 animate-fade-in-up delay-200">
+            <h1 class="text-[4rem] sm:text-[6rem] md:text-[8rem] lg:text-[9rem] leading-[0.8] font-black tracking-logo lowercase mb-6 select-none">
                 harvest
             </h1>
-            
-            <!-- Scroll Down Arrow -->
-            <button class="mb-2 md:mb-6 p-2 hover:opacity-70 hover:translate-y-2 transition-all duration-300 focus:outline-none" aria-label="Scroll down">
-                <svg width="24" height="36" viewBox="0 0 24 36" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-6 h-9 md:w-8 md:h-12">
-                    <path d="M12 0V34M12 34L5 27M12 34L19 27" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
-                </svg>
+            <p class="text-lg md:text-xl font-serif italic tracking-wide mb-10 text-white/90 max-w-2xl text-pretty">
+                Modern Coffee Custodians
+            </p>
+            <div class="flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#" class="px-10 py-3.5 bg-white text-black text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-white/90 transition-all rounded-full">
+                    Shop Coffee
+                </a>
+                <a href="#" class="px-10 py-3.5 border border-white/40 text-white text-[11px] font-bold tracking-[0.2em] uppercase hover:bg-white hover:text-black transition-all rounded-full backdrop-blur-md">
+                    Visit Us
+                </a>
+            </div>
+        </div>
+
+        <!-- Bottom Content: Scroll Indicator -->
+        <div class="relative z-10 w-full px-6 pb-12 flex justify-center animate-fade-in delay-400">
+            <button class="group flex flex-col items-center space-y-4 hover:opacity-60 transition-opacity duration-300" aria-label="Scroll down">
+                <span class="text-[10px] font-bold tracking-[0.3em] uppercase opacity-60 group-hover:opacity-100 transition-opacity">Scroll</span>
+                <div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
             </button>
         </div>
 
